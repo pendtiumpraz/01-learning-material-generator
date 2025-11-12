@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator Materi Pembelajaran</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 Generator Materi Pembelajaran</h1>
+            <p>Buat materi pembelajaran lengkap dengan outline, konten, soal, dan kesimpulan</p>
+        </header>
+        
+        <div class="input-section">
+            <div class="form-group">
+                <label for="topic">Topik Pembelajaran:</label>
+                <input type="text" id="topic" placeholder="Contoh: Fotosintesis, Sejarah Indonesia, dll">
+            </div>
+            
+            <div class="form-group">
+                <label for="level">Tingkat Pendidikan:</label>
+                <select id="level">
+                    <option value="SD">Sekolah Dasar</option>
+                    <option value="SMP">Sekolah Menengah Pertama</option>
+                    <option value="SMA">Sekolah Menengah Atas</option>
+                    <option value="Kuliah">Perguruan Tinggi</option>
+                </select>
+            </div>
+            
+            <button id="generateBtn" class="generate-btn">Generate Materi</button>
+        </div>
+        
+        <div class="progress-section" id="progressSection" style="display: none;">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p id="progressText">Memulai proses...</p>
+        </div>
+        
+        <div class="results-section" id="resultsSection" style="display: none;">
+            <div class="result-card">
+                <h3>📋 Outline Materi</h3>
+                <div id="outlineResult" class="result-content"></div>
+            </div>
+            
+            <div class="result-card">
+                <h3>📚 Materi Detail</h3>
+                <div id="contentResult" class="result-content"></div>
+            </div>
+            
+            <div class="result-card">
+                <h3>❓ Soal Latihan</h3>
+                <div id="questionsResult" class="result-content"></div>
+            </div>
+            
+            <div class="result-card">
+                <h3>📝 Kesimpulan</h3>
+                <div id="summaryResult" class="result-content"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
